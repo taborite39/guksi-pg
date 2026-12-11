@@ -2,7 +2,7 @@
 
 > **사용법:** 아래 `=====` 사이의 내용을 통째로 복사해 ChatGPT 새 대화의 첫 메시지로 붙여 넣습니다.
 > 함께 코드도 주어야 ChatGPT가 실제 파일을 볼 수 있습니다. 둘 중 하나를 하세요.
-> - GitHub 저장소 주소를 함께 알려 주기 (공개 저장소라 읽을 수 있음)
+> - GitHub 저장소 주소를 함께 알려 주기: https://github.com/taborite39/guksi-pg (공개 저장소라 읽을 수 있음)
 > - 또는 `guksi-pg` 폴더를 압축해서 첨부하기 (`node_modules`, `.next`, `.data`, `.env.local`은 빼고)
 
 =====
@@ -14,6 +14,9 @@
 - 명령어를 알려 줄 때는 **Windows PowerShell**에서 그대로 붙여 넣어 실행할 수 있게 한 줄씩 줘.
 - 코드를 고칠 때는 "어느 파일의 어느 부분을 무엇으로 바꾸는지" 분명히 알려 주고, 가능하면 파일 전체를 다시 줘.
 - 비밀값(교수 비밀번호, SESSION_SECRET 등)은 대화에 쓰지 말고, `.env.local`에 직접 넣으라고 안내해 줘.
+
+## 코드 위치
+- GitHub: https://github.com/taborite39/guksi-pg (main 브랜치)
 
 ## 앱 소개
 - 이름: **스포츠지도사 필기 대비** (프로젝트 폴더 `guksi-pg`)
